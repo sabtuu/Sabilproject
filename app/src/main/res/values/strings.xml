@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Daily Journal</string>
+    <string name="judul">Judul</string>
+    <string name="isi">Isi Catatan</string>
+    <string name="simpan">Simpan</string>
+    <string name="bagikan">Bagikan</string>
+</resources>
